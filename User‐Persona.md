@@ -1,6 +1,6 @@
 
 # Young Student
-<img src="user-attachments/assets/014c5b72-1e6a-453c-bd62-a30144ff8a5f" alt="girl" width="300">
+<img src="/user-attachments/assets/014c5b72-1e6a-453c-bd62-a30144ff8a5f" alt="girl" width="300">
 
 
 - User Persona: Emma Hartmann
@@ -48,7 +48,7 @@ ___
 # Middle age man
 
 
-<img src="user-attachments/assets/7722c009-2fcb-4634-9840-583ae971fb40" alt= "man" width="300">
+<img src="/user-attachments/assets/7722c009-2fcb-4634-9840-583ae971fb40" alt= "man" width="300">
 
 
 - User Persona: Markus Schneider
