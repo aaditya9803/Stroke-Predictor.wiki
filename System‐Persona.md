@@ -2,8 +2,6 @@
 
 <img src="/user-attachments/assets/87b1a9ff-4bcc-4d4e-9404-ec774d578f04" alt="Description of the image" width="300">
 
-![assistant](https://github.com)
-
 
 ## Description:
 The Stroke Prevention and Care Advisor is a digital assistant designed to support users in understanding their stroke risk, promoting stroke prevention, and providing reliable and empathetic guidance for maintaining better health.
