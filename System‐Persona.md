@@ -1,6 +1,8 @@
 # Stroke Prevention and Care Advisor
 
-<img src="uploads/f270b1a1963dc96aeab587064b8f51f6/DALL_E_2025-01-26_19.36.02_-_A_detailed_anime-style_illustration_of_a_friendly_and_empathetic_digital_assistant_represented_as_a_person._The_character_has_a_futuristic_yet_approac.webp" alt="Description of the image" width="300">
+<img src="/user-attachments/assets/87b1a9ff-4bcc-4d4e-9404-ec774d578f04" alt="Description of the image" width="300">
+
+![assistant](https://github.com)
 
 
 ## Description:
@@ -47,3 +49,4 @@ Offers an intuitive interface and easy-to-understand responses, ensuring users o
 ### Connected and Informed
 
 Links users to resources such as nearby medical facilities, stroke rehabilitation programs, or trusted healthcare professionals, when appropriate.
+
