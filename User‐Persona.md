@@ -45,7 +45,7 @@ Social Media: Instagram (for fitness and health tips), Pinterest (for healthy re
 ___
 
 
-# Middle age man
+# Middle aged man
 
 
 <img src="/user-attachments/assets/7722c009-2fcb-4634-9840-583ae971fb40" alt= "man" width="300">
